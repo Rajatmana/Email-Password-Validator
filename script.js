@@ -37,3 +37,4 @@ form.addEventListener("submit", function (dets) {
         successMessage.textContent = "Everything is correct ✅";
     }
 });
+
